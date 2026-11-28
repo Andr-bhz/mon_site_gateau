@@ -9,7 +9,8 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
     if(empty($nom)) {
         $nom =" la case du nom est vide  . <br>" ;
         $nom = "veuiller entrer le nom";
-    }else{
+    }
+    else{
         $nom = test_input($_POST['name']);
     }
     if(empty($email)){
@@ -18,6 +19,9 @@ if($_SERVER['REQUEST_METHOD'] == 'POST') {
     }  
     else{
         $email = test_input($_POST['email']);    }
+}
+else{
+    echo 'impossible de lire la page' == 403 ;
 }
 // foreach ($user as $key => $value) {
 //     'admin' .  'open' ;
