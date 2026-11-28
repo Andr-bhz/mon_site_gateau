@@ -8,7 +8,13 @@ $_SESSION['admin'] = [
     'user' => 'john',
     'password' => '***'
 ] ;
-
+$_COOKIE['name'] == [
+    'user' => 'mireille',
+    'password' => '123'
+];
+if($nom == $_POST['name']){
+    //alert bienvenue sur l'autre page donc js et php en comminincation
+}
 ?>
 
 <!DOCTYPE html>
