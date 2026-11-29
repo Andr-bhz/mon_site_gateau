@@ -49,9 +49,12 @@ else{
         <input type="text" name="email" id="email" placeholder="Entrer votre email" required>
         <span class="error.email"><?= @$error_nom ?></span>
     </div>
+    <div>
+        <input type="password" name="password" id="password" placeholder="Entrer votre mot de pass">
+    </div>
         <input type="checkbox" name="box" id="box" class="box">
         <button type="submit" class="send">Envoyer</button>  
-</form>
+    </form>
 </div>
 <script>
     const bbtn = document.getElementById('bbtn');
