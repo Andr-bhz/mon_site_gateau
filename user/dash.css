@@ -65,7 +65,7 @@ input{
     color:white;
     margin: 20px;
     padding: 10px;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 input:hover{
     color:white;
@@ -108,12 +108,12 @@ input:focus{
     justify-content: center;
     border:solid rgba(90, 14, 14, 0.637);
     background-color:#7c7a7b15;
-    margin: 190px;
+    margin: 230px;
     border-radius: 30px;
     padding:60px;
     color:rgb(5, 4, 4);
     font-size: 25px;
-    height: 300px;
+    height: 340px;
     width: 400px;
     border-radius: 25px;
     border: 5px solid transparent ;
