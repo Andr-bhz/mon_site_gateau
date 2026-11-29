@@ -99,8 +99,24 @@ input:focus{
   initial-value: 0deg;
   inherits: false;
 }
-
-
+.password-vue{
+    position:relative;
+    display: inline-block;
+}
+.password-vue input{
+    padding-right: 40px;
+}
+#togglePassword{
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+}
 .group-Form {
     display: flex;
     flex-direction: column;
