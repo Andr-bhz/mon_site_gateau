@@ -52,7 +52,7 @@ else{
     <div class="password-vue">
         <label for="">Password:</label>
         <input type="password" name="password" id="password" placeholder="Entrer votre mot de pass">
-        <button type="button" id="togglePassword" aria-label="Afficher le mot de passe"></button>
+        <button type="button" id="togglePassword" aria-label="Afficher le mot de passe">👁️</button>
     </div>
         <input type="checkbox" name="box" id="box" class="box">
         <button type="submit" class="send">Envoyer</button>  
@@ -68,6 +68,17 @@ else{
     }) {
      
     }
+    const togglePassword = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+
+    togglePassword.addEventListener('click', function () {
+        // Alterne entre 'password' et 'text'
+        const isPassword = passwordInput.getAttribute('type') === 'password';
+        passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+        
+        // Change l'icône selon l'état
+        this.textContent = isPassword ? '' : '👁️';
+    });
 </script>
 </body>
 </html>
