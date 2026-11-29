@@ -49,8 +49,10 @@ else{
         <input type="text" name="email" id="email" placeholder="Entrer votre email" required>
         <span class="error.email"><?= @$error_nom ?></span>
     </div>
-    <div>
+    <div class="password-vue">
+        <label for="">Password:</label>
         <input type="password" name="password" id="password" placeholder="Entrer votre mot de pass">
+        <button type="button" id="togglePassword" aria-label="Afficher le mot de passe"></button>
     </div>
         <input type="checkbox" name="box" id="box" class="box">
         <button type="submit" class="send">Envoyer</button>  
