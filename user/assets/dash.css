@@ -60,8 +60,9 @@ body.dark-mode label{
 } */
 input{
     margin-left: 40px;
-    padding-left: 80px;
-    height: 15px;
+    padding-left: 10px;
+    height: 10px;
+    width:220px;
     color:white;
     margin: 20px;
     padding: 10px;
@@ -73,7 +74,9 @@ input:hover{
     transition: 0.4s;
     border: solid rgb(29, 29, 129);
 }
+
 button{
+
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -100,6 +103,7 @@ input:focus{
   inherits: false;
 }
 .password-vue{
+    margin-right:35px;
     position:relative;
     display: inline-block;
 }
@@ -121,16 +125,16 @@ input:focus{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap:0px;
+    gap:-10px;
     justify-content: center;
     border:solid rgba(90, 14, 14, 0.637);
     background-color:#7c7a7b15;
-    margin: 190px;
-    border-radius: 30px;
-    padding:80px;
+    margin: 0px;
+    border-radius: 20px;
+    padding:50px;
     color:rgb(5, 4, 4);
-    font-size: 25px;
-    height: 345px;
+    font-size: 20px;
+    height: 370px;
     width: 400px;
     border-radius: 25px;
     border: 5px solid transparent ;

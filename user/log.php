@@ -8,10 +8,11 @@ $_SESSION['admin'] = [
     'user' => 'john',
     'password' => '***'
 ] ;
-$_COOKIE['name'] == [
-    'user' => 'mireille',
+$name = $_COOKIE['name'] == [
+    'user' => 'Richard',
     'password' => '123'
 ];
+echo $name;
 if($nom == $_POST['name']){
     //alert bienvenue sur l'autre page donc js et php en comminincation
 }
@@ -56,7 +57,7 @@ et de Fermeture veuillez consulter sur la barre suivante <br>
     <div class="spinner"></div>
   </div>
 
-  <!-- Contenu principal de ta page -->
+
   <main id="contenu-page">
     <h1>Bienvenue sur mon site</h1>
     <p>Le contenu s'affiche une fois le chargement terminé.</p>
@@ -96,10 +97,9 @@ function cacherLoader() {
   }
 }
 
-// Se déclenche quand toute la page (HTML, CSS, images) est chargée
 window.addEventListener("load", cacherLoader);
 
-// Sécurité : si la page est restaurée depuis le cache du navigateur (bouton Précédent)
+
 window.addEventListener("pageshow", (event) => {
   if (event.persisted) {
     cacherLoader();

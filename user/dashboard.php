@@ -34,7 +34,7 @@ else{
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dashboard</title>
-    <link rel="stylesheet" href="dash.css">
+    <link rel="stylesheet" href="./assets/dash.css">
 </head>
 <body>
   <div class="login">
@@ -52,7 +52,7 @@ else{
     <div class="password-vue">
         <label for="">Password:</label>
         <input type="password" name="password" id="password" placeholder="Entrer votre mot de pass">
-        <button type="button" id="togglePassword" aria-label="Afficher le mot de passe">👁️</button>
+        <button type="button" id="togglePassword" aria-label="Afficher le mot de passe" required>👁️</button>
     </div>
         <input type="checkbox" name="box" id="box" class="box">
         <button type="submit" class="send">Envoyer</button>  
@@ -77,7 +77,7 @@ else{
         passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
         
         // Change l'icône selon l'état
-        this.textContent = isPassword ? '' : '👁️';
+        this.textContent = isPassword ? '👁️' : '👀👤';
     });
 </script>
 </body>
