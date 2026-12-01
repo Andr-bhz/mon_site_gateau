@@ -2,20 +2,16 @@
     // json_encode($_POST['email']);
     $i = null;
     $age = date('Y');
+    $nom =null;
+    //alert bienvenue sur l'autre page donc js et php en comminincation
+session_set_cookie_params(86400);
 session_start();
 
-$_SESSION['admin'] = [
-    'user' => 'john',
-    'password' => '***'
-] ;
-$name = $_COOKIE['name'] == [
-    'user' => 'Richard',
-    'password' => '123'
-];
-echo $name;
-if($nom == $_POST['name']){
-    //alert bienvenue sur l'autre page donc js et php en comminincation
-}
+$_SESSION['debut_session'] = time();
+$_SESSION['duree-max'] = 60 ;
+$_SESSION['role'] = 'admin';
+
+
 ?>
 
 <!DOCTYPE html>
@@ -29,6 +25,11 @@ if($nom == $_POST['name']){
 
     <link rel="stylesheet" href="./style.css">    
 </head>
+  <button 
+    id="btn-togggle"
+    class="btn-toggle"
+    type="button"
+  >☰ </button>
              <div>
                 <a href="./dashboard.php" id=""><button  class="dash" id="dash">Sign_In</button></a>
              </div>
@@ -39,11 +40,7 @@ if($nom == $_POST['name']){
     <button id="btn" class="btn">🌙/☀️</button>
 </header>
 <body>
-    <button 
-    id="btn-togggle"
-    class="btn-toggle"
-    type="button"
-  >☰ </button>
+  
     <div id="zoneDonnees" class="donnees-box">
     </div>
         <strong><h1 id="Accueil" >Welcome in my web<span>Site</span> </h1></strong>
