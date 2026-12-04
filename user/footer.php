@@ -13,9 +13,9 @@
     <a style="text-decoration:none; color:white;"  href="https://instagram.com/mauricebhzlark" target="_blank">📸 Instagram</a>
     <a style="text-decoration:none; color:white;"  href="https://github.com/andr-bhz" target="_blank">🐙 GitHub</a>
 </p>
-    <!-- <div class="social">
+    <div class="social">
         <a href="" target="_blanck" rel="noopener noreferrer" aria-label="WhatsApp">
             <i class="fa-brands fa-whatsapp"></i>
         </a>
-    </div> -->
+    </div>
 </Footer>
